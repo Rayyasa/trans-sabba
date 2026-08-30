@@ -35,7 +35,7 @@ export default function HeroSection({
           <h1 className="text-7xl font-extrabold text-white tracking-tight btn-text">
             {titleStart}{" "}
             <span
-              className="inline-block bg-amber-500 px-3 py-1 rounded-md"
+              className="inline-block bg-[#DF0303] px-3 py-1 rounded-md"
               style={{ textShadow: "0 2px 8px rgba(0, 0, 0, 0.45)" }}
             >
               {titleHighlight}

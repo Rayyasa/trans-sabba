@@ -47,7 +47,7 @@ export default function Navbar({
                 onClick={() => handleClick(label)}
                 className={[
                   "whitespace-nowrap px-5 h-17 text-sm text-inter font-medium transition-colors duration-200 ",
-                  isActive ? "text-amber-500 " : "text-black",
+                  isActive ? "text-[#DF0303] " : "text-black",
                   ,
                 ].join(" ")}
               >
@@ -60,7 +60,7 @@ export default function Navbar({
         {/* Contact Us */}
         <button
           type="button"
-          className="shrink-0 px-6 py-2.5 rounded-full text-sm font-semibold btn-text text-[#0C3153] bg-linear-to-b from-amber-400 to-amber-500 hover:from-amber-300 hover:to-amber-400 shadow-sm transition-colors"
+          className="shrink-0 px-6 py-2.5 rounded-full text-sm font-semibold btn-text text-white bg-[#DF0303] shadow-sm transition-colors"
         >
           Contact Us
         </button>
